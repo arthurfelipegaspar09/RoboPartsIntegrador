@@ -2,7 +2,9 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
 <style>
     /* Layout: cabeçalho fixo, hero com miniatura, sobre curto, case com a loja RoboParts navegável dentro de uma janela de navegador, contato. Laranja como acento da ARS sobre grafite azulado; a loja mantém as cores originais da RoboParts. */
     :root {
@@ -581,6 +583,74 @@
     .dica b {
         color: var(--ink);
         font-weight: 600;
+    }
+
+    /* Link para a loja RoboParts completa, abaixo da pré-visualização */
+    .loja-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        margin-top: 22px;
+        padding: 18px 22px 18px 26px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--accent);
+        border-radius: 14px;
+        color: var(--ink);
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s, border-color .2s;
+    }
+
+    .loja-link:hover {
+        transform: translateY(-2px);
+        border-color: var(--accent);
+        box-shadow: 0 14px 28px -16px var(--accent);
+    }
+
+    .loja-link-txt {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+    }
+
+    .loja-link-txt small {
+        font-family: var(--f-mono);
+        font-size: 12px;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        color: var(--mute);
+    }
+
+    .loja-link-txt strong {
+        font-family: var(--f-display);
+        font-size: clamp(1.05rem, 2.4vw, 1.3rem);
+        font-weight: 600;
+    }
+
+    .loja-link-seta {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: var(--accent);
+        color: var(--on-accent);
+        font-size: 20px;
+        font-weight: 700;
+        box-shadow: 0 8px 22px -10px var(--accent);
+        transition: transform .2s;
+    }
+
+    .loja-link:hover .loja-link-seta {
+        transform: translateX(4px);
+    }
+
+    .loja-link:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
     }
 
     .mais {
@@ -2242,7 +2312,8 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="ars-mark" viewBox="9 22 636 636">
         <circle cx="327" cy="340" r="318" fill="#e35f21" />
-        <path fill="#05080a" d="M135 228 250 163V517L135 452Z M270 152 327 120 385 152V530L327 562 270 528Z M405 163 520 228V452L405 517Z" />
+        <path fill="#05080a"
+            d="M135 228 250 163V517L135 452Z M270 152 327 120 385 152V530L327 562 270 528Z M405 163 520 228V452L405 517Z" />
     </symbol>
 </svg>
 
@@ -2259,7 +2330,8 @@
             <a href="#contato">Contato</a>
         </nav>
         <button class="theme" id="tema" type="button" aria-label="Alternar tema claro e escuro">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
             </svg>
         </button>
@@ -2272,7 +2344,8 @@
             <div>
                 <p class="eyebrow">ARS · criação de sites</p>
                 <h1>Sites sob medida, <em>do layout ao servidor.</em></h1>
-                <p class="lead">A ARS cria sites e lojas virtuais completos. Nosso projeto mais recente é a RoboParts, uma loja de robôs que você pode navegar logo abaixo.</p>
+                <p class="lead">A ARS cria sites e lojas virtuais completos. Nosso projeto mais recente é a RoboParts,
+                    uma loja de robôs que você pode navegar logo abaixo.</p>
                 <div class="cta">
                     <a class="btn btn-main" href="#case">Navegar pela RoboParts</a>
                     <a class="btn btn-line" href="#contato">Falar com a ARS</a>
@@ -2297,7 +2370,9 @@
                     <small>Loja de robôs</small>
                     <h3>Beyond Human.</h3>
                     <p>Robôs para indústrias, fazendas, comércio e laboratórios.</p>
-                    <div class="chips"><span>Industriais</span><span>Humanoides</span><span>Sociais</span><span>Agrícolas</span><span>Colaborativos</span></div>
+                    <div class="chips">
+                        <span>Industriais</span><span>Humanoides</span><span>Sociais</span><span>Agrícolas</span><span>Colaborativos</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -2310,8 +2385,11 @@
                 <h2>Criamos o site e entregamos funcionando.</h2>
             </div>
             <div>
-                <p>A ARS desenvolve sites para negócios que precisam de mais do que uma página bonita: visual feito para o assunto do cliente, área de login, painel para cadastrar o próprio conteúdo e publicação em servidor.</p>
-                <div class="tags"><span>Lojas virtuais</span><span>Sites institucionais</span><span>Painel de administração</span><span>Chatbot</span><span>Publicação</span></div>
+                <p>A ARS desenvolve sites para negócios que precisam de mais do que uma página bonita: visual feito para
+                    o assunto do cliente, área de login, painel para cadastrar o próprio conteúdo e publicação em
+                    servidor.</p>
+                <div class="tags"><span>Lojas virtuais</span><span>Sites institucionais</span><span>Painel de
+                        administração</span><span>Chatbot</span><span>Publicação</span></div>
             </div>
         </div>
     </section>
@@ -2321,7 +2399,8 @@
             <div class="case-head">
                 <p class="eyebrow">Case · RoboParts</p>
                 <h2>Navegue pela loja que a ARS criou.</h2>
-                <p>A RoboParts vende robôs industriais, humanoides, sociais, agrícolas e colaborativos. Esta é a página inicial do projeto, funcionando aqui mesmo, com o robô 3D interativo: passe o mouse sobre ele.</p>
+                <p>A RoboParts vende robôs industriais, humanoides, sociais, agrícolas e colaborativos. Esta é a página
+                    inicial do projeto, funcionando aqui mesmo, com o robô 3D interativo: passe o mouse sobre ele.</p>
             </div>
 
             <div class="paginas" id="paginas" role="group" aria-label="Página da RoboParts">
@@ -2334,27 +2413,42 @@
                 <div class="rp" id="rp" data-m="claro">
                     <div class="rp-view" id="view"></div>
                     <div class="rp-toast" id="toast" role="status"></div>
-                    <button class="rp-chat-btn" id="chatBtn" type="button" aria-label="Abrir chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <button class="rp-chat-btn" id="chatBtn" type="button" aria-label="Abrir chat"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
                         </svg></button>
                     <div class="rp-chat" id="chat">
-                        <div class="rp-chat-t"><span>Fale com a gente</span><button type="button" id="chatX" aria-label="Fechar chat">✕</button></div>
+                        <div class="rp-chat-t"><span>Fale com a gente</span><button type="button" id="chatX"
+                                aria-label="Fechar chat">✕</button></div>
                         <div class="rp-msgs" id="msgs">
                             <div class="rp-b bot">Olá! Pergunte sobre preços, categorias ou contato.</div>
                         </div>
                         <div class="rp-sug" id="sug"></div>
-                        <form id="chatForm"><input id="chatIn" type="text" placeholder="Digite sua mensagem..." autocomplete="off" aria-label="Mensagem"><button type="submit">Enviar</button></form>
+                        <form id="chatForm"><input id="chatIn" type="text" placeholder="Digite sua mensagem..."
+                                autocomplete="off" aria-label="Mensagem"><button type="submit">Enviar</button></form>
                     </div>
                 </div>
             </div>
             <p class="dica"><span>Passe o mouse sobre o robô: a cabeça e o corpo acompanham o cursor.</span></p>
 
+            <a class="loja-link" href="./app/php/login.php" target="_blank" rel="noopener">
+                <span class="loja-link-txt">
+                    <small>Gostou do que viu?</small>
+                    <strong>Abrir a loja RoboParts completa</strong>
+                </span>
+                <span class="loja-link-seta" aria-hidden="true">→</span>
+            </a>
+
             <details class="mais">
                 <summary>Ver como o projeto foi montado</summary>
                 <div class="tec">
                     <div>
-                        <p style="color:var(--ink-2);margin-bottom:16px">Todo o site fica na pasta <code>app/</code>. O banco MySQL já está configurado para quando a loja crescer.</p>
-                        <div class="stack"><span>PHP</span><span>Apache</span><span>Docker</span><span>MySQL 8.4</span><span>JavaScript</span><span>CSS</span><span>Spline 3D</span><span>Coolify</span></div>
+                        <p style="color:var(--ink-2);margin-bottom:16px">Todo o site fica na pasta <code>app/</code>. O
+                            banco MySQL já está configurado para quando a loja crescer.</p>
+                        <div class="stack"><span>PHP</span><span>Apache</span><span>Docker</span><span>MySQL
+                                8.4</span><span>JavaScript</span><span>CSS</span><span>Spline
+                                3D</span><span>Coolify</span></div>
                     </div>
                     <pre class="tree" aria-label="Estrutura de pastas do RoboParts">RoboParts/
 ├── <b>app/</b>
@@ -2399,14 +2493,14 @@
         email: ''
     };
 
-    (function() {
+    (function () {
         var raiz = document.documentElement;
-        var $ = function(id) {
+        var $ = function (id) {
             return document.getElementById(id);
         };
 
         /* Tema da página da ARS */
-        $('tema').addEventListener('click', function() {
+        $('tema').addEventListener('click', function () {
             var escuro = raiz.dataset.theme === 'dark' ||
                 (!raiz.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
             raiz.dataset.theme = escuro ? 'light' : 'dark';
@@ -2415,7 +2509,7 @@
         /* Miniatura do hero */
         var mock = $('mock'),
             mockBtn = $('mockTema');
-        mockBtn.addEventListener('click', function() {
+        mockBtn.addEventListener('click', function () {
             var claro = mock.dataset.m === 'escuro';
             mock.dataset.m = claro ? 'claro' : 'escuro';
             mockBtn.textContent = 'tema: ' + (claro ? 'claro' : 'escuro');
@@ -2467,14 +2561,14 @@
             conf: null,
             form: '',
             ok: null,
-            cats: CATS.map(function(c) {
+            cats: CATS.map(function (c) {
                 return {
                     id: c[0],
                     nome: c[1],
                     desc: c[2]
                 };
             }),
-            prods: RAW.map(function(r) {
+            prods: RAW.map(function (r) {
                 return {
                     id: 'p' + (++seq),
                     cat: r[0],
@@ -2489,41 +2583,41 @@
 
         var view = $('view'),
             rp = $('rp');
-        var esc = function(s) {
-            return String(s).replace(/[&<>"']/g, function(c) {
+        var esc = function (s) {
+            return String(s).replace(/[&<>"']/g, function (c) {
                 return {
                     '&': '&amp;',
                     '<': '&lt;',
                     '>': '&gt;',
                     '"': '&quot;',
                     "'": '&#39;'
-                } [c];
+                }[c];
             });
         };
-        var fmt = function(v) {
+        var fmt = function (v) {
             return 'R$ ' + v.toLocaleString('pt-BR', {
                 minimumFractionDigits: 2,
                 maximumFractionDigits: 2
             });
         };
-        var parcela = function(v) {
+        var parcela = function (v) {
             return v >= 120 ? '12x de ' + fmt(v / 12) : '';
         };
-        var catNome = function(id) {
-            var c = S.cats.filter(function(x) {
+        var catNome = function (id) {
+            var c = S.cats.filter(function (x) {
                 return x.id === id;
             })[0];
             return c ? c.nome : '';
         };
-        var prod = function(id) {
-            return S.prods.filter(function(p) {
+        var prod = function (id) {
+            return S.prods.filter(function (p) {
                 return p.id === id;
             })[0];
         };
-        var desc = function(p) {
+        var desc = function (p) {
             return p.antigo ? Math.round((1 - p.preco / p.antigo) * 100) : 0;
         };
-        var qtdCarrinho = function() {
+        var qtdCarrinho = function () {
             var n = 0;
             for (var k in S.cart) n += S.cart[k];
             return n;
@@ -2548,7 +2642,7 @@
         }
 
         function doCat(id) {
-            return S.prods.filter(function(p) {
+            return S.prods.filter(function (p) {
                 return p.cat === id;
             });
         }
@@ -2571,23 +2665,23 @@
 
         function rodape() {
             return '<footer class="rp-rodape"><div class="rp-rodape-g"><div><p class="rp-marca">RoboParts</p><p>Beyond Human.</p></div>' +
-                '<div><h4>Categorias</h4>' + S.cats.map(function(c) {
+                '<div><h4>Categorias</h4>' + S.cats.map(function (c) {
                     return '<a href="#" data-go="categoria:' + c.id + '">' + esc(c.nome) + '</a>';
                 }).join('') + '</div>' +
                 '<div><h4>Loja</h4><a href="#" data-go="produtos">Todos os produtos</a><a href="#" data-go="carrinho">Carrinho</a><a href="#" data-go="sobre">Sobre nós</a></div></div>' +
                 '<p class="rp-base">© 2026 RoboParts. Todos os direitos reservados.</p></footer>';
         }
-        var pagina = function(inner, est) {
+        var pagina = function (inner, est) {
             return topo() + '<main class="rp-pg' + (est ? ' est' : '') + '">' + inner + '</main>' + rodape();
         };
 
         /* ----- Páginas ----- */
         function home() {
-            var cats = S.cats.map(function(c, i) {
+            var cats = S.cats.map(function (c, i) {
                 var n = doCat(c.id).length;
                 return '<a class="rp-catc" href="#" data-go="categoria:' + c.id + '"><span class="n">' + ('0' + (i + 1)).slice(-2) + '</span><strong>' + esc(c.nome) + '</strong><small>' + n + (n === 1 ? ' produto' : ' produtos') + '</small></a>';
             }).join('');
-            var vit = S.cats.map(function(c) {
+            var vit = S.cats.map(function (c) {
                 var l = doCat(c.id).slice(0, 4);
                 return '<div class="rp-vit"><div class="rp-vit-t"><div><h3><a href="#" data-go="categoria:' + c.id + '" style="text-decoration:none">' + esc(c.nome) + '</a></h3><p>' + esc(c.desc) + '</p></div><a class="rp-ver" href="#" data-go="categoria:' + c.id + '">Ver categoria</a></div>' +
                     (l.length ? grade(l) : '<div class="rp-vazio"><p>Nenhum produto nesta categoria ainda.</p></div>') + '</div>';
@@ -2605,11 +2699,11 @@
 
         function produtos() {
             var q = S.q.trim().toLowerCase();
-            var l = S.prods.filter(function(p) {
+            var l = S.prods.filter(function (p) {
                 return (!S.fcat || p.cat === S.fcat) && (!q || (p.nome + ' ' + p.desc + ' ' + catNome(p.cat)).toLowerCase().indexOf(q) > -1);
             });
             var f = '<button class="rp-f' + (!S.fcat ? ' on' : '') + '" type="button" data-act="filtro:">Todas</button>' +
-                S.cats.map(function(c) {
+                S.cats.map(function (c) {
                     return '<button class="rp-f' + (S.fcat === c.id ? ' on' : '') + '" type="button" data-act="filtro:' + c.id + '">' + esc(c.nome) + '</button>';
                 }).join('');
             return pagina('<h1>' + (q ? 'Resultados para "' + esc(S.q.trim()) + '"' : 'Produtos') + '</h1><div class="rp-filtro">' + f + '</div>' +
@@ -2617,13 +2711,13 @@
         }
 
         function categoria() {
-            var c = S.cats.filter(function(x) {
+            var c = S.cats.filter(function (x) {
                 return x.id === S.arg;
             })[0] || S.cats[0];
             if (!c) return pagina('<div class="rp-vazio"><h3>Nenhuma categoria cadastrada</h3></div>');
             var l = doCat(c.id);
             return pagina('<p class="rp-trilha"><a href="#" data-go="home">Início</a> / ' + esc(c.nome) + '</p><h1>' + esc(c.nome) + '</h1><p class="rp-sub-t">' + esc(c.desc) + '</p>' +
-                '<div class="rp-filtro">' + S.cats.map(function(x) {
+                '<div class="rp-filtro">' + S.cats.map(function (x) {
                     return '<button class="rp-f' + (x.id === c.id ? ' on' : '') + '" type="button" data-go="categoria:' + x.id + '">' + esc(x.nome) + '</button>';
                 }).join('') + '</div>' +
                 (l.length ? grade(l) : '<div class="rp-vazio"><h3>Nenhum produto nesta categoria</h3></div>'));
@@ -2635,11 +2729,11 @@
             var d = desc(p),
                 eco = p.antigo ? p.antigo - p.preco : 0;
             var m = p.nome.match(/RP-[\w-]+/);
-            var specs = (p.specs || '').split('\n').filter(Boolean).map(function(l) {
+            var specs = (p.specs || '').split('\n').filter(Boolean).map(function (l) {
                 var i = l.indexOf(':');
                 return '<tr><td>' + esc(l.slice(0, i)) + '</td><td>' + esc(l.slice(i + 1).trim()) + '</td></tr>';
             }).join('');
-            var rel = doCat(p.cat).filter(function(r) {
+            var rel = doCat(p.cat).filter(function (r) {
                 return r.id !== p.id;
             }).slice(0, 4);
             return pagina('<p class="rp-trilha"><a href="#" data-go="home">Início</a> / <a href="#" data-go="produtos">Produtos</a> / <a href="#" data-go="categoria:' + p.cat + '">' + esc(catNome(p.cat)) + '</a> / ' + esc(p.nome) + '</p>' +
@@ -2671,7 +2765,7 @@
 
         function sobre() {
             return pagina('<div class="rp-txt"><h1>Sobre a RoboParts</h1><p>A RoboParts vende robôs para indústrias, fazendas, comércio e laboratórios, de braços articulados a humanoides de pesquisa. Nosso lema é <em>"Beyond Human."</em>: automatizar o que for repetitivo, pesado ou perigoso para que as pessoas façam o que só elas fazem.</p>' +
-                '<h2>O que você encontra aqui</h2><ul class="rp-lista">' + S.cats.map(function(c) {
+                '<h2>O que você encontra aqui</h2><ul class="rp-lista">' + S.cats.map(function (c) {
                     return '<li><a href="#" data-go="categoria:' + c.id + '">' + esc(c.nome) + '</a> — ' + esc(c.desc) + '</li>';
                 }).join('') + '</ul>' +
                 '<h2>Como comprar</h2><ol class="rp-lista"><li>Crie sua conta ou entre com o seu e-mail.</li><li>Navegue pelas categorias e adicione os produtos ao carrinho.</li><li>Revise o carrinho e finalize a compra.</li></ol>' +
@@ -2705,15 +2799,15 @@
             var f = '';
             if (S.form === 'cat') f = '<form class="rp-adm-f" data-form="novacat"><input name="nome" type="text" placeholder="Nome da categoria" required aria-label="Nome da categoria"><button class="rp-cb" type="submit">Criar categoria</button><button class="rp-cl" type="button" data-act="fechaform">Cancelar</button></form>';
             if (S.form === 'prod') f = '<form class="rp-adm-f" data-form="novoprod"><input name="nome" type="text" placeholder="Nome do produto" required aria-label="Nome do produto"><select name="cat" aria-label="Categoria">' +
-                S.cats.map(function(c) {
+                S.cats.map(function (c) {
                     return '<option value="' + c.id + '"' + (S.formCat === c.id ? ' selected' : '') + '>' + esc(c.nome) + '</option>';
                 }).join('') + '</select><input name="preco" type="number" min="1" step="0.01" placeholder="Preço (R$)" required aria-label="Preço"><button class="rp-cb" type="submit">Criar produto</button><button class="rp-cl" type="button" data-act="fechaform">Cancelar</button></form>';
-            var blocos = S.cats.map(function(c) {
+            var blocos = S.cats.map(function (c) {
                 var l = doCat(c.id),
                     kc = 'c:' + c.id;
                 return '<section class="rp-bloco"><div class="rp-lin cat"><a href="#" data-go="categoria:' + c.id + '"><strong>' + esc(c.nome) + '</strong></a><span><a href="#" data-act="formprod:' + c.id + '">+ produto</a> ' +
                     '<button class="rp-del' + (S.conf === kc ? ' conf' : '') + '" type="button" data-act="delcat:' + c.id + '">' + (S.conf === kc ? 'confirmar exclusão' : 'excluir') + '</button></span></div>' +
-                    (l.length ? l.map(function(p) {
+                    (l.length ? l.map(function (p) {
                         var kp = 'p:' + p.id;
                         return '<div class="rp-lin"><span><a href="#" data-go="produto:' + p.id + '">' + esc(p.nome) + '</a> · ' + fmt(p.preco) + '</span><button class="rp-del' + (S.conf === kp ? ' conf' : '') + '" type="button" data-act="delprod:' + p.id + '">' + (S.conf === kp ? 'confirmar' : 'excluir') + '</button></div>';
                     }).join('') : '<p class="rp-min">Nenhum produto nesta categoria.</p>') + '</section>';
@@ -2758,11 +2852,11 @@
                 morto = false,
                 app = null,
                 local = null;
-            robotOff = function() {
+            robotOff = function () {
                 morto = true;
                 try {
                     if (app && app.dispose) app.dispose();
-                } catch (e) {}
+                } catch (e) { }
                 if (local) local();
             };
 
@@ -2773,34 +2867,34 @@
                 c2.setAttribute('role', 'img');
                 c2.setAttribute('aria-label', 'Robô 3D interativo');
                 cv.replaceWith(c2);
-                (robotMod || (robotMod = import('./js/robo3d.js'))).then(function(m) {
+                (robotMod || (robotMod = import('./js/robo3d.js'))).then(function (m) {
                     if (morto || !c2.isConnected) return;
                     local = m.iniciarRobo(c2, hero);
                     c2.classList.add('on');
-                }).catch(function(err) {
+                }).catch(function (err) {
                     console.error('Robô 3D:', err);
                 });
             }
 
-            var limite = new Promise(function(_, rej) {
-                setTimeout(function() {
+            var limite = new Promise(function (_, rej) {
+                setTimeout(function () {
                     rej(new Error('tempo esgotado'));
                 }, 15000);
             });
             Promise.race([
-                import(SPLINE_RUNTIME).then(function(m) {
+                import(SPLINE_RUNTIME).then(function (m) {
                     app = new m.Application(cv);
                     return app.load(SPLINE_CENA);
                 }),
                 limite
-            ]).then(function() {
+            ]).then(function () {
                 if (morto) return;
                 cv.classList.add('on');
-            }).catch(function(err) {
+            }).catch(function (err) {
                 console.warn('Cena Spline indisponível, usando o robô local:', err);
                 try {
                     if (app && app.dispose) app.dispose();
-                } catch (e) {}
+                } catch (e) { }
                 app = null;
                 usarLocal();
             });
@@ -2817,7 +2911,7 @@
             rp.dataset.m = S.theme;
             var a = S.arg ? '?' + (S.page === 'produto' ? 'id=' : 'c=') + (S.page === 'produto' ? S.arg : S.arg.replace('robos-', '')) : '';
             $('url').textContent = 'app/' + ARQ[S.page] + (S.page === 'produto' || S.page === 'categoria' ? a : S.page === 'produtos' && S.q ? '?q=' + encodeURIComponent(S.q) : '');
-            document.querySelectorAll('#paginas .chip').forEach(function(c) {
+            document.querySelectorAll('#paginas .chip').forEach(function (c) {
                 c.classList.toggle('on', c.dataset.go.split(':')[0] === S.page);
             });
             view.scrollTop = keep ? top : 0;
@@ -2830,7 +2924,7 @@
             el.textContent = t;
             el.classList.add('on');
             clearTimeout(tt);
-            tt = setTimeout(function() {
+            tt = setTimeout(function () {
                 el.classList.remove('on');
             }, 2300);
         }
@@ -2883,7 +2977,8 @@
                 S.fcat = arg;
             }
             if (pg === 'produtos' && p.length === 1 && S.page !== 'produtos') {
-                /* mantém busca/filtro atuais */ }
+                /* mantém busca/filtro atuais */
+}
             S.page = pg;
             S.arg = arg;
             render();
@@ -2999,21 +3094,21 @@
                     return;
                 }
                 if (n === 'delprod') {
-                    S.prods = S.prods.filter(function(x) {
+                    S.prods = S.prods.filter(function (x) {
                         return x.id !== id;
                     });
                     delete S.cart[id];
                     toast('Produto excluído.');
                 } else {
-                    S.prods.filter(function(x) {
+                    S.prods.filter(function (x) {
                         return x.cat === id;
-                    }).forEach(function(x) {
+                    }).forEach(function (x) {
                         delete S.cart[x.id];
                     });
-                    S.prods = S.prods.filter(function(x) {
+                    S.prods = S.prods.filter(function (x) {
                         return x.cat !== id;
                     });
-                    S.cats = S.cats.filter(function(x) {
+                    S.cats = S.cats.filter(function (x) {
                         return x.id !== id;
                     });
                     if (S.fcat === id) S.fcat = '';
@@ -3025,7 +3120,7 @@
         }
 
         /* Eventos da loja e dos botões de páginas (delegação) */
-        $('case').addEventListener('click', function(e) {
+        $('case').addEventListener('click', function (e) {
             var el = e.target.closest('[data-go],[data-act],[data-scroll]');
             if (!el || !$('case').contains(el)) {
                 if (S.menu && !e.target.closest('.rp-menu') && !e.target.closest('.rp-user')) {
@@ -3051,7 +3146,7 @@
             }
         });
 
-        view.addEventListener('submit', function(e) {
+        view.addEventListener('submit', function (e) {
             var f = e.target.closest('form[data-form]');
             if (!f) return;
             e.preventDefault();
@@ -3112,7 +3207,7 @@
         });
 
         /* Luz do hero que segue o cursor */
-        view.addEventListener('pointermove', function(e) {
+        view.addEventListener('pointermove', function (e) {
             var h = e.target.closest('.rp-hero');
             if (!h) return;
             var r = h.getBoundingClientRect(),
@@ -3141,17 +3236,17 @@
             return p.length <= 3 ? 0 : p.length <= 7 ? 1 : 2;
         }
         var REGRAS = [{
-                k: ['preco', 'valor', 'custa', 'quanto', 'orcamento'],
-                r: 'Os valores aparecem em cada produto do catálogo. Para projetos sob medida ou compras em quantidade, fale com a nossa equipe pelo WhatsApp ou por e-mail.'
-            },
-            {
-                k: ['whatsapp', 'telefone', 'ligar', 'contato', 'atendente', 'falar', 'email'],
-                r: 'Você pode falar com a nossa equipe pelo WhatsApp ou por e-mail.'
-            },
-            {
-                k: ['robo', 'industrial', 'humanoide', 'agricola', 'colaborativo', 'social', 'categoria'],
-                r: 'Temos 5 categorias: industriais, humanoides, sociais, agrícolas e colaborativos.'
-            }
+            k: ['preco', 'valor', 'custa', 'quanto', 'orcamento'],
+            r: 'Os valores aparecem em cada produto do catálogo. Para projetos sob medida ou compras em quantidade, fale com a nossa equipe pelo WhatsApp ou por e-mail.'
+        },
+        {
+            k: ['whatsapp', 'telefone', 'ligar', 'contato', 'atendente', 'falar', 'email'],
+            r: 'Você pode falar com a nossa equipe pelo WhatsApp ou por e-mail.'
+        },
+        {
+            k: ['robo', 'industrial', 'humanoide', 'agricola', 'colaborativo', 'social', 'categoria'],
+            r: 'Temos 5 categorias: industriais, humanoides, sociais, agrícolas e colaborativos.'
+        }
         ];
 
         function responder(txt) {
@@ -3175,28 +3270,28 @@
         function perguntar(t) {
             bolha(t, 'eu');
             var b = bolha('…', 'bot');
-            setTimeout(function() {
+            setTimeout(function () {
                 b.textContent = responder(t);
                 $('msgs').scrollTop = 1e6;
             }, 500);
         }
-        $('chatBtn').addEventListener('click', function() {
+        $('chatBtn').addEventListener('click', function () {
             $('chat').classList.toggle('on');
             if ($('chat').classList.contains('on')) $('chatIn').focus();
         });
-        $('chatX').addEventListener('click', function() {
+        $('chatX').addEventListener('click', function () {
             $('chat').classList.remove('on');
         });
-        ['Qual o preço?', 'kuanto custa?', 'Falar com atendente'].forEach(function(q) {
+        ['Qual o preço?', 'kuanto custa?', 'Falar com atendente'].forEach(function (q) {
             var b = document.createElement('button');
             b.type = 'button';
             b.textContent = q;
-            b.addEventListener('click', function() {
+            b.addEventListener('click', function () {
                 perguntar(q);
             });
             $('sug').appendChild(b);
         });
-        $('chatForm').addEventListener('submit', function(e) {
+        $('chatForm').addEventListener('submit', function (e) {
             e.preventDefault();
             var v = $('chatIn').value.trim();
             if (!v) return;
@@ -3209,16 +3304,16 @@
         /* Destaque do menu conforme a seção */
         var links = document.querySelectorAll('nav a');
         if ('IntersectionObserver' in window) {
-            var io = new IntersectionObserver(function(es) {
-                es.forEach(function(en) {
-                    if (en.isIntersecting) links.forEach(function(a) {
+            var io = new IntersectionObserver(function (es) {
+                es.forEach(function (en) {
+                    if (en.isIntersecting) links.forEach(function (a) {
                         a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id);
                     });
                 });
             }, {
                 rootMargin: '-45% 0px -50% 0px'
             });
-            ['sobre', 'case', 'contato'].forEach(function(id) {
+            ['sobre', 'case', 'contato'].forEach(function (id) {
                 io.observe($(id));
             });
         }
