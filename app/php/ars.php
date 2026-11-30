@@ -2432,7 +2432,7 @@
             </div>
             <p class="dica"><span>Passe o mouse sobre o robô: a cabeça e o corpo acompanham o cursor.</span></p>
 
-            <a class="loja-link" href="./app/php/login.php" target="_blank" rel="noopener">
+            <a class="loja-link" href="./login.php" target="_blank" rel="noopener">
                 <span class="loja-link-txt">
                     <small>Gostou do que viu?</small>
                     <strong>Abrir a loja RoboParts completa</strong>
