@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/includes/bootstrap.php';
 exigir_admin();
-require __DIR__ . '/includes/footer.php';
+
 
 $titulo = 'Painel';
 $css = ['admin.css'];
